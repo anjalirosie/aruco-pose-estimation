@@ -1,6 +1,8 @@
 # aruco-pose-estimation
 
-Camera calibration, ArUco marker detection, and working out where the camera is from markers on a wall. I didn't have a way to know the true camera position with a real camera, so I wrote a small renderer (with lens distortion, blur and noise). That way I know the exact ground truth and can measure the error.
+Those square QR-code-looking stickers in robotics labs let a camera figure out exactly where it is in the room. This project teaches a camera to do that and checks how accurate it is.
+
+**Technical side:** Camera calibration, ArUco marker detection, and working out where the camera is from markers on a wall. I didn't have a way to know the true camera position with a real camera, so I wrote a small renderer (with lens distortion, blur and noise). That way I know the exact ground truth and can measure the error.
 
 ![localization](media/localization.gif)
 
